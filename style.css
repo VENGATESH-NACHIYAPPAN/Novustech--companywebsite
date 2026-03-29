@@ -1,0 +1,517 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+:root {
+  --primary-color: #3aa0d8;
+}
+
+
+header {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(247, 247, 247);
+  position: relative;
+}
+
+.logo {
+  position: relative;
+}
+.logo img {
+  width: 80px;
+  margin-left: 50px;
+}
+.logo h3 {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  color: rgb(91, 78, 78);
+}
+
+.mobileicon {
+  display: none;
+}
+
+header ul {
+  list-style: none;
+  margin-right: 30px;
+}
+header ul li {
+  display: inline-block;
+}
+header ul li a {
+  font-size: 20px;
+  text-decoration: none;
+  transition: all 0.15s ease-in;
+  margin: 0px 20px;
+  font-weight: bold;
+  color: #d35b6b;
+}
+header ul li:hover {
+  transition: all ease-in 0.20s;
+  border: 0px solid black;
+  padding: 8px 0px;
+  border-radius: 10px;
+  background-color: #5b454723;
+  color: white;
+}
+header .home,.contact,.about,.service {
+  padding: 8px 0px;
+  border-radius: 10px;
+  background-color: #5b454723;
+}
+
+.hero-section {
+  margin: auto;
+  display: flex;
+  height: 80vh;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.hero-content h3 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: #db6819;
+}
+.hero-content p {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #50292e;
+}
+.hero-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.hero-btn button {
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid #d35b6b;
+  border-radius: 10px;
+  background-color: rgb(247, 243, 243);
+  color: #da6776;
+}
+.hero-btn button:hover {
+  color: rgb(247, 243, 243);
+  background-color: #da6776;
+  transition: all ease-in 0.16s;
+}
+.hero-btn button:active {
+  color: #db6819;
+  background-color: white;
+  transition: all ease-in 0.15s;
+}
+.hero-image img {
+  width: 400px;
+  height: 400px;
+}
+
+
+.grid-headline {
+  text-align: left;
+  width: 100%;
+  height: 100px;
+  font-size: 30px;
+  padding-left: 30px;
+  color: #db6819e6;
+  display: flex;
+  align-items: center;
+}
+
+.grid-class {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.box1 {
+  width: 280px;
+  height: 305px;
+  background-color: rgb(247, 247, 247);
+  padding-left: 30px;
+  padding-right: 20px;
+  border-radius: 5%;
+}
+.box1:hover {
+  box-shadow: 0px 0px 16px 0px rgb(218 103 118);
+  transition: all 0.20s ease;
+}
+.box1 img {
+  width: 142px;
+  height: 80px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  padding: 0px 30px;
+}
+.box1 h2 {
+  margin-bottom: 20px;
+  color: black;
+  font-weight: lighter;
+}
+.box1 p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: lighter;
+  color: rgb(115, 111, 111);
+}
+.box1 a {
+  color: #da6776;
+}
+
+
+.information {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: rgb(247, 247, 247);
+  padding: 50px;
+}
+.information img {
+  width: 400px;
+  height: 400px;
+}
+.information form {
+  padding: 20px 30px;
+}
+.information form h3 {
+  font-size: 30px;
+  margin-bottom: 50px;
+  color: rgb(91, 78, 78);
+}
+.information form input {
+  padding: 15px 10px;
+  margin-bottom: 20px;
+  outline: none;
+  font-size: 20px;
+  width: 350px;
+  border-radius: 5px;
+  border: 1px solid #d35b6b;
+}
+.information form textarea {
+  padding: 15px 10px;
+  margin-bottom: 20px;
+  outline: none;
+  font-size: 20px;
+  border-radius: 5px;
+  width: 350px;
+  border: 1px solid #d35b6b;
+}
+.information form button {
+  width: 80px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #d35b6b;
+  background-color: #c66a7347;
+  color: rgb(97, 82, 82);
+  font-size: 15px;
+  cursor: pointer;
+}
+.information form button:hover {
+  transition: all 0.20s ease-in;
+  color: #a44350;
+}
+.information form button:active {
+  background-color: #ba6972e4;
+}
+
+.footer {
+  width: 100%;
+  height: 60vh;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  
+}
+.foot-box {
+  background-color: rgb(247, 247, 247);
+  width: 300px;
+  height: 280px;
+  position: relative;
+}
+.f1 img {
+  width: 80px;
+  margin-left: 10px;
+}
+.f1 h3 {
+  position: absolute;
+  top: 16%;
+  left: 28%;
+}
+.f1 .number {
+  margin-top: 30px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+.f1 .mail {
+  margin-left: 20px;
+}
+.f1 a {
+  color: #da6776;
+}
+.foot-box a {
+  text-decoration: none;
+  display: block;
+}
+.f2 h2 {
+  margin-left: 23px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: rgb(91, 78, 78);
+}
+.f2 a {
+  margin-left: 23px;
+  color: #da6776;
+  padding: 6px 0px;
+}
+.f2 p {
+  margin-left: 23px;
+  color: #db6819e6;
+}
+.btn-2 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 15px;
+}
+.btn-2 a img {
+  width: 34px;
+  height: 34px;
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+
+
+  header {
+    height: 80px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .logo img {
+    width: 50px;
+    margin-left: 15px;
+  }
+
+
+  .mobileicon {
+    display: block;
+    cursor: pointer;
+    margin-right: 20px;
+    z-index: 10;
+  }
+  .mobileicon img {
+    width: 40px;
+    height: 40px;
+  }
+
+
+  .menus {
+    position: absolute;
+    top: 80px;      
+    left: -100%;       
+    width: 100%;
+    background-color: #3aa0d8;
+    padding: 15px 0;
+    transition: left 0.35s ease;
+    z-index: 999;
+  }
+
+  .menus.active {
+    left: 0;
+  }
+
+  .menus ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .menus ul li {
+    display: block;   
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .menus ul li a {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+  }
+
+  header .home {
+    background-color: transparent;
+  }
+
+
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 30px 15px;
+    text-align: center;
+  }
+
+  
+  .hero-section.hero {
+    flex-direction: column-reverse;
+  }
+
+  .hero-content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .hero-btn {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-btn button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 15px auto 0;
+    display: block;
+  }
+
+
+  .grid-headline {
+    height: auto;
+    padding: 20px 15px;
+  }
+
+  .grid-headline h3 {
+    font-size: 20px;
+  }
+
+
+  .grid-class {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 15px;
+  }
+
+  .box1 {
+    width: 90%;
+    max-width: 340px;
+    height: auto;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .box1 img {
+    margin: 10px auto 15px;
+    display: block;
+  }
+
+ 
+  .information {
+    flex-direction: column;
+    padding: 30px 15px;
+    text-align: center;
+  }
+
+  .imgclass img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .information form {
+    padding: 0;
+    width: 100%;
+  }
+
+  .information form h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .information form input,
+  .information form textarea {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .information form button {
+    width: 100px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .footer {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    padding: 20px 15px;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .foot-box {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    margin-bottom: 0;
+  }
+
+  .f1 h3 {
+    position: static;
+    margin-left: 10px;
+    margin-top: 5px;
+  }
+
+  .f1 .number,
+  .f1 .mail {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .f2 h2 {
+    margin-left: 0;
+  }
+
+  .f2 a {
+    margin-left: 0;
+  }
+
+  .f2 p {
+    margin-left: 0;
+  }
+
+  .btn-2 {
+    margin-top: 10px;
+    gap: 10px;
+  }
+}
